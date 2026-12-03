@@ -102,6 +102,7 @@
     ? `Search ${documents.length} questions and concepts across the handbook.`
     : 'Search questions and concepts across the handbook.'}
   shouldFilter={false}
+  class="max-sm:-mt-[calc(0.75rem+env(safe-area-inset-bottom))]"
 >
   {@render commandContents()}
 </Command.Dialog>
